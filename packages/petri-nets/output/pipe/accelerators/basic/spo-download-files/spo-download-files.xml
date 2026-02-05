@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<pnml>
+  <net>
+    <token id="Default" red="0" green="0" blue="0"/>
+    <place id="992e6c61-4c8c-4c86-abcd-ca050b40fadd">
+      <graphics>
+        <position x="835.0000305175781" y="496"/>
+      </graphics>
+      <name>
+        <value>992e6c61-4c8c-4c86-abcd-ca050b40fadd</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="9f6b7e47-ca23-4330-bb6e-90ab80f464a1">
+      <graphics>
+        <position x="608.0000305175781" y="489"/>
+      </graphics>
+      <name>
+        <value>9f6b7e47-ca23-4330-bb6e-90ab80f464a1</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="dbc8a95c-9ed7-4391-bca9-837cee3f219b">
+      <graphics>
+        <position x="1088.0000305175781" y="466"/>
+      </graphics>
+      <name>
+        <value>dbc8a95c-9ed7-4391-bca9-837cee3f219b</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="298853ee-299e-43b6-8385-55ef782578b6">
+      <graphics>
+        <position x="876.0000305175781" y="930"/>
+      </graphics>
+      <name>
+        <value>298853ee-299e-43b6-8385-55ef782578b6</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="bdde3e10-8e8a-4a67-9652-c4c198ffc246">
+      <graphics>
+        <position x="606.0000305175781" y="941"/>
+      </graphics>
+      <name>
+        <value>bdde3e10-8e8a-4a67-9652-c4c198ffc246</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="38defddd-37d3-4eb9-b5f9-7bedf9dda3a2">
+      <graphics>
+        <position x="1500.0000305175781" y="884"/>
+      </graphics>
+      <name>
+        <value>38defddd-37d3-4eb9-b5f9-7bedf9dda3a2</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="815da663-447f-422b-8672-04f1436eb9ee">
+      <graphics>
+        <position x="1174.0000305175781" y="920"/>
+      </graphics>
+      <name>
+        <value>815da663-447f-422b-8672-04f1436eb9ee</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="4f47f86a-78f8-427d-8457-55c40f4f71ad">
+      <graphics>
+        <position x="1465.0000305175781" y="1095"/>
+      </graphics>
+      <name>
+        <value>4f47f86a-78f8-427d-8457-55c40f4f71ad</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="7706d6e0-c61f-4ef2-9866-8af271ea0e52">
+      <graphics>
+        <position x="107" y="175"/>
+      </graphics>
+      <name>
+        <value>7706d6e0-c61f-4ef2-9866-8af271ea0e52</value>
+      </name>
+      <initialMarking>
+        <value>Default,1</value>
+      </initialMarking>
+    </place>
+    <place id="fa3cf948-5145-497f-a9ce-33051a519a09">
+      <graphics>
+        <position x="649.0000305175781" y="122"/>
+      </graphics>
+      <name>
+        <value>fa3cf948-5145-497f-a9ce-33051a519a09</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="18db7296-dfae-4458-bf57-a1f0d5ce8fb3">
+      <graphics>
+        <position x="392.0000305175781" y="177"/>
+      </graphics>
+      <name>
+        <value>18db7296-dfae-4458-bf57-a1f0d5ce8fb3</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="31daa8f6-0bd5-4b31-8890-d0ec940564b8">
+      <graphics>
+        <position x="127" y="496"/>
+      </graphics>
+      <name>
+        <value>31daa8f6-0bd5-4b31-8890-d0ec940564b8</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="8a31b35b-8bd4-49bf-a814-3a2a1dd05cf2">
+      <graphics>
+        <position x="918.0000305175781" y="149"/>
+      </graphics>
+      <name>
+        <value>8a31b35b-8bd4-49bf-a814-3a2a1dd05cf2</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <place id="c5e08581-3ea9-4471-b63e-c70570e32d7b">
+      <graphics>
+        <position x="1434.0000305175781" y="486"/>
+      </graphics>
+      <name>
+        <value>c5e08581-3ea9-4471-b63e-c70570e32d7b</value>
+      </name>
+      <initialMarking>
+        <value/>
+      </initialMarking>
+    </place>
+    <transition id="ba6259da-6531-4af9-b978-e16303dee3db">
+      <graphics>
+        <position x="895.0000305175781" y="496"/>
+      </graphics>
+      <name>
+        <value>ba6259da-6531-4af9-b978-e16303dee3db</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <transition id="2833a276-cd4d-4c75-bcf4-961605436c7e">
+      <graphics>
+        <position x="668.0000305175781" y="489"/>
+      </graphics>
+      <name>
+        <value>2833a276-cd4d-4c75-bcf4-961605436c7e</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <transition id="bd37e339-5a10-476b-877f-393caf822be6">
+      <graphics>
+        <position x="1148.0000305175781" y="466"/>
+      </graphics>
+      <name>
+        <value>bd37e339-5a10-476b-877f-393caf822be6</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <transition id="46427548-3301-4fa7-be76-dc0075fb4892">
+      <graphics>
+        <position x="936.0000305175781" y="930"/>
+      </graphics>
+      <name>
+        <value>46427548-3301-4fa7-be76-dc0075fb4892</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <transition id="037ed741-37f9-42de-8ae5-fc4005c7dd56">
+      <graphics>
+        <position x="666.0000305175781" y="941"/>
+      </graphics>
+      <name>
+        <value>037ed741-37f9-42de-8ae5-fc4005c7dd56</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <transition id="2590b792-ef79-45fd-bd77-40a32e56c35c">
+      <graphics>
+        <position x="1234.0000305175781" y="920"/>
+      </graphics>
+      <name>
+        <value>2590b792-ef79-45fd-bd77-40a32e56c35c</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <transition id="d892c4c9-3064-49ae-a2de-64cc5f793651">
+      <graphics>
+        <position x="167" y="175"/>
+      </graphics>
+      <name>
+        <value>d892c4c9-3064-49ae-a2de-64cc5f793651</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <transition id="17460dc4-2274-453c-a1bf-97658e3ff6cc">
+      <graphics>
+        <position x="709.0000305175781" y="122"/>
+      </graphics>
+      <name>
+        <value>17460dc4-2274-453c-a1bf-97658e3ff6cc</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <transition id="8cffa33c-6638-4370-8b73-33c7637b8925">
+      <graphics>
+        <position x="452.0000305175781" y="177"/>
+      </graphics>
+      <name>
+        <value>8cffa33c-6638-4370-8b73-33c7637b8925</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <transition id="d532782a-2257-45e7-9435-6ba6f2819391">
+      <graphics>
+        <position x="187" y="496"/>
+      </graphics>
+      <name>
+        <value>d532782a-2257-45e7-9435-6ba6f2819391</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <transition id="e6503940-521b-4ad5-adee-dd4fe525f9d5">
+      <graphics>
+        <position x="978.0000305175781" y="149"/>
+      </graphics>
+      <name>
+        <value>e6503940-521b-4ad5-adee-dd4fe525f9d5</value>
+      </name>
+      <orientation>
+        <value>0</value>
+      </orientation>
+    </transition>
+    <arc id="1eaba1bc-508f-433c-add6-03c0aa3727a2" source="992e6c61-4c8c-4c86-abcd-ca050b40fadd" target="ba6259da-6531-4af9-b978-e16303dee3db">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="055a2784-d5d8-4f35-a4a7-b4fac5d5f583" source="9f6b7e47-ca23-4330-bb6e-90ab80f464a1" target="2833a276-cd4d-4c75-bcf4-961605436c7e">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="67a8337d-034e-42ff-b08c-69d813848ac5" source="dbc8a95c-9ed7-4391-bca9-837cee3f219b" target="bd37e339-5a10-476b-877f-393caf822be6">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="d4e88858-7880-4289-bff9-80c77a0ca6df" source="298853ee-299e-43b6-8385-55ef782578b6" target="46427548-3301-4fa7-be76-dc0075fb4892">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="14195e12-8f31-4fa4-ae2e-e611d26046b4" source="bdde3e10-8e8a-4a67-9652-c4c198ffc246" target="037ed741-37f9-42de-8ae5-fc4005c7dd56">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="de62c09f-ecd2-4114-999a-e90eec6897dd" source="815da663-447f-422b-8672-04f1436eb9ee" target="2590b792-ef79-45fd-bd77-40a32e56c35c">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="d7ede528-6c59-4889-90e9-13566d992a37" source="7706d6e0-c61f-4ef2-9866-8af271ea0e52" target="d892c4c9-3064-49ae-a2de-64cc5f793651">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="bbae4a8e-6769-4ada-abe9-693fd8f05acc" source="fa3cf948-5145-497f-a9ce-33051a519a09" target="17460dc4-2274-453c-a1bf-97658e3ff6cc">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="4a00bab0-bf50-459b-a406-6a55f75f2558" source="18db7296-dfae-4458-bf57-a1f0d5ce8fb3" target="8cffa33c-6638-4370-8b73-33c7637b8925">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="b082781a-848b-4dbd-b7cd-4c3d042f0fc2" source="31daa8f6-0bd5-4b31-8890-d0ec940564b8" target="d532782a-2257-45e7-9435-6ba6f2819391">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="45c29e72-6d58-442a-8032-3f30c64edbe0" source="8a31b35b-8bd4-49bf-a814-3a2a1dd05cf2" target="e6503940-521b-4ad5-adee-dd4fe525f9d5">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="7ef2d86d-3a30-4286-91c7-ac9e810dc720" source="ba6259da-6531-4af9-b978-e16303dee3db" target="dbc8a95c-9ed7-4391-bca9-837cee3f219b">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="ca486173-c04c-4247-b5a6-0c6cb157293d" source="2833a276-cd4d-4c75-bcf4-961605436c7e" target="992e6c61-4c8c-4c86-abcd-ca050b40fadd">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="4288f72f-629f-4e4d-9413-6e28381f6392" source="bd37e339-5a10-476b-877f-393caf822be6" target="bdde3e10-8e8a-4a67-9652-c4c198ffc246">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="1c7afa4d-7a74-46f0-8637-adf60e36c01a" source="bd37e339-5a10-476b-877f-393caf822be6" target="c5e08581-3ea9-4471-b63e-c70570e32d7b">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="5f6aac1a-8c4e-4b2e-a50d-e81a5d7062f0" source="46427548-3301-4fa7-be76-dc0075fb4892" target="815da663-447f-422b-8672-04f1436eb9ee">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="1368499c-591e-4c2a-8fda-36596b7612ea" source="037ed741-37f9-42de-8ae5-fc4005c7dd56" target="298853ee-299e-43b6-8385-55ef782578b6">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="847848de-b55d-42c9-8a55-b06ce0dece20" source="2590b792-ef79-45fd-bd77-40a32e56c35c" target="38defddd-37d3-4eb9-b5f9-7bedf9dda3a2">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="ce78d729-a106-4f35-89c4-8b21d60fbd6a" source="2590b792-ef79-45fd-bd77-40a32e56c35c" target="4f47f86a-78f8-427d-8457-55c40f4f71ad">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="3599adea-5865-44b0-bfe1-6fddd7629c51" source="d892c4c9-3064-49ae-a2de-64cc5f793651" target="18db7296-dfae-4458-bf57-a1f0d5ce8fb3">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="b171dbb4-b16d-478e-9199-89c63c4e5e92" source="17460dc4-2274-453c-a1bf-97658e3ff6cc" target="8a31b35b-8bd4-49bf-a814-3a2a1dd05cf2">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="69acbbb1-fc0d-4b5d-ac7b-07c20e8ede9e" source="8cffa33c-6638-4370-8b73-33c7637b8925" target="fa3cf948-5145-497f-a9ce-33051a519a09">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="e286294e-efad-49e4-b44b-ca234328e1b3" source="d532782a-2257-45e7-9435-6ba6f2819391" target="9f6b7e47-ca23-4330-bb6e-90ab80f464a1">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+    <arc id="a31d53b5-283f-4065-9fe7-e3d1f68734ec" source="e6503940-521b-4ad5-adee-dd4fe525f9d5" target="31daa8f6-0bd5-4b31-8890-d0ec940564b8">
+      <inscription>
+        <value>Default,1</value>
+      </inscription>
+    </arc>
+  </net>
+</pnml>

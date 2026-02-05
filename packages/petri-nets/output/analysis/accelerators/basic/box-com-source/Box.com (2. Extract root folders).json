@@ -1,0 +1,75 @@
+{
+    "petriNet": {
+        "places": 31,
+        "transitions": 31,
+        "arcs": 66
+    },
+    "metrics": {
+        "volume": {
+            "duration": 0.039029999999911524,
+            "result": 128
+        },
+        "averageOutputArcsPerPlace": {
+            "duration": 0.021784000000025117,
+            "result": 1
+        },
+        "averageOutputArcsPerTransition": {
+            "duration": 0.036701999999877444,
+            "result": 1.1290322580645162
+        },
+        "cyclomaticNumber": {
+            "duration": 0.021447000000080152,
+            "result": 6
+        },
+        "liveness": {
+            "duration": 24.647603000000345,
+            "result": {
+                "isTimedOut": false,
+                "isL1Live": true,
+                "deadTransitions": []
+            }
+        },
+        "modulesBiggestFirst": {
+            "duration": 34.440967,
+            "result": {
+                "isTimedOut": false,
+                "modules": 16
+            }
+        },
+        "modulesSmallestFirst": {
+            "duration": 22.492541999999958,
+            "result": {
+                "isTimedOut": false,
+                "modules": 14
+            }
+        },
+        "levelsBiggestFirst": {
+            "duration": 0.11862999999993917,
+            "result": {
+                "isTimedOut": false,
+                "levels": 6
+            }
+        },
+        "levelsSmallestFirst": {
+            "duration": 0.03999400000020614,
+            "result": {
+                "isTimedOut": false,
+                "levels": 3
+            }
+        },
+        "cycles": {
+            "duration": 0.5945050000000265,
+            "result": {
+                "isTimedOut": false,
+                "cycles": 0
+            }
+        },
+        "unstructuredness": {
+            "duration": 0.03976299999976618,
+            "result": {
+                "isTimedOut": false,
+                "unstructuredness": -9
+            }
+        }
+    }
+}

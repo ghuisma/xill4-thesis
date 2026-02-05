@@ -1,0 +1,180 @@
+{
+    "petriNet": {
+        "places": 251,
+        "transitions": 229,
+        "arcs": 536
+    },
+    "metrics": {
+        "volume": {
+            "duration": 0.2926920000463724,
+            "result": 1016
+        },
+        "averageOutputArcsPerPlace": {
+            "duration": 0.14658399997279048,
+            "result": 0.9123505976095617
+        },
+        "averageOutputArcsPerTransition": {
+            "duration": 0.14760600007139146,
+            "result": 1.3406113537117903
+        },
+        "cyclomaticNumber": {
+            "duration": 0.1782440000679344,
+            "result": 58
+        },
+        "liveness": {
+            "duration": 60001.368986000074,
+            "result": {
+                "isTimedOut": true,
+                "isL1Live": false,
+                "deadTransitions": [
+                    "30a4ecba-aec1-446b-a2fc-e44216226657",
+                    "5a35af4e-bbd1-49c9-a36e-122fd3946258",
+                    "68e79621-240e-4651-bdb5-a86340ff5d9c",
+                    "3d9025c8-cfa2-445b-9a40-a2e5b6839003",
+                    "b68fa046-b850-4de5-9604-5cb4cc57adf6",
+                    "41d86ef2-9a9f-47c3-b610-ce97a9b6f699",
+                    "1d0e56ec-85a2-4b1a-9c28-f6574421aed3",
+                    "2e55b7cb-93a3-4687-a3c5-01ed94bbebcf",
+                    "7d330570-5e29-4463-9e8c-18096452b332",
+                    "6da402a4-2f8c-429a-8167-bec31a0899f7",
+                    "1e628a7e-ceb3-4ea6-88ff-5006646c97f5",
+                    "89acf741-54ea-4946-80c6-da945a1c362c",
+                    "42f1fe79-f900-48d0-b88d-222991550b65",
+                    "88a6eb6c-761e-45d2-bcba-e6165392fa7e",
+                    "0c2e7bbd-a098-43c2-81d9-6eea109a28c1",
+                    "533acf80-65d5-4ef0-ab35-41b26f34e6b4",
+                    "70428c51-6cd3-469e-af25-af69fa1b9cb8",
+                    "73ab47f8-b57e-4a1f-90b1-bb4001af816c",
+                    "8eb4171b-7b72-4383-ae86-d0a9d1839158",
+                    "1e1fe33d-b90f-47b7-bc38-7af0d0c1bc28",
+                    "a156be00-c7e3-44bf-92bd-1398ee6abc92",
+                    "706b155e-350a-48d1-8e26-2511a8e49702",
+                    "2e2ccafa-dfcc-4a63-90b3-0e0affcc4351",
+                    "034196cc-5557-49a1-abef-48b91caac8ee",
+                    "cd9bd399-3c32-48f9-a34c-44380f13928e",
+                    "4a5de420-159a-40d3-b416-6bbdb975ad26",
+                    "04df282b-ac4e-41c0-91fe-c5b4116b6d2a",
+                    "750bde45-204e-4a49-8a4a-e10f2b2c2174",
+                    "c31196af-cb91-42b0-95c3-2ce794e3f844",
+                    "37a4a1f1-db3d-4608-bd63-e73a713e227e",
+                    "f885441c-f7b8-467f-acd4-6fe2c171d9e6",
+                    "416e43df-ffba-4e5e-ac72-ce8bc823fd4f",
+                    "eddf4019-3c5f-4fd3-a38a-1d114d544c0d",
+                    "1e61933e-1ed8-4f5f-8917-6dfca6dd4ca3",
+                    "33dd9473-9514-4331-8bf9-f20cc2fdc279",
+                    "b76e6532-4f2c-4299-8fb6-34636b3b89c5",
+                    "bda314c4-070d-4b40-af80-5c5869ad0922",
+                    "d62e004a-1093-4d59-ad39-5d17db6cd055",
+                    "6f150eff-0bc6-415e-b5c8-45a53649e856",
+                    "ec42e46f-ed86-4258-8e2e-007f3455564a",
+                    "7e244017-2e08-4470-8a44-a4ebe1233c12",
+                    "5b29fafb-0a7a-4a5c-92c6-c92860731452",
+                    "d5e63b2b-33d8-4860-bf35-0c9478647eef",
+                    "3dc3dd84-1691-40b4-80a8-f23da11b9f77",
+                    "ed51607d-1629-4f21-affa-b295aae5b12c",
+                    "0c71623f-e3ff-49f2-8c60-7eea9e49724f",
+                    "64d22290-21b9-41e6-82ca-8de88fd6959a",
+                    "09c820f4-46a4-49a2-b8f2-374a2f9c47f2",
+                    "605180ff-2a73-4108-80e8-50970f9de09a",
+                    "951bf9e0-ce6e-4da4-98bd-ee2688c5abe8",
+                    "bb54db6a-878d-473e-9483-fbefcf6108d3",
+                    "f7c9ea4c-2d5d-4663-9110-7dbf6b89bded",
+                    "469a9bb2-f2b5-428e-a441-5da74eecbf85",
+                    "97bda2e4-0bbb-4104-ad34-b758f42c7610",
+                    "f8dec912-70fd-4d9f-a251-c0da51b39b33",
+                    "8d4b3337-88ef-45de-8a64-b307b9102bc3",
+                    "90040eff-091d-44cb-81d5-1decdeded9d6",
+                    "987b2b40-7763-4c33-b18f-298555ee82e8",
+                    "c145b599-24d7-46b3-8217-064e32dda4de",
+                    "8db53ad6-a6a0-41fe-9bdf-c2cd720fb1a4",
+                    "48e051b1-2d5c-439d-8ef8-a4544a7a1fe0",
+                    "3efc9270-2cb2-4c84-861d-3d262ee9095d",
+                    "d8e861d4-7697-47a4-8c49-a6912628ad7e",
+                    "3977fbb4-573d-4687-873a-5ae56229c161",
+                    "98fd5147-669a-4f79-94af-e1e861cafa76",
+                    "16b8ae1b-6746-486a-929b-abb095e5b8fb",
+                    "75fae21d-2538-4fa0-8c09-a4020e88e60b",
+                    "eb0afb5c-5933-4224-9b43-3027726b2caa",
+                    "d1dee45a-f2dc-4959-8e08-1f3501c2bfc2",
+                    "26c1c46d-92b8-456a-bfb8-195483500bcf",
+                    "705f7238-a21d-404c-abc5-e15aa2ef9f12",
+                    "2f1e8e19-466b-4c07-8489-298c6f849f51",
+                    "45110c48-f47f-458c-b8ee-f682bf5dff54",
+                    "f8e67737-e105-4982-ac84-8653de152a6e",
+                    "4421f7b7-a1f1-4182-a9d9-b423aff9cf79",
+                    "b5e5d38d-42b9-4022-90a1-459cdf49a500",
+                    "09455c9e-a521-42f3-965a-5c65835cf972",
+                    "c353cffe-7f31-4d2f-9cf0-3db946f9e447",
+                    "f331c3ea-cfa3-4f5f-ba97-fe785283b8b5",
+                    "6e99bdc6-fa31-45c1-88d7-5c8f3592e48b",
+                    "a15f39f9-ceb9-4e03-ba48-751ede03515c",
+                    "2121878e-140b-45aa-99f3-33a554902651",
+                    "1c1da70d-59dc-4b17-8fb7-70e8ebe258e3",
+                    "5abe5762-21a1-459d-9ebb-655c7e543840",
+                    "978d391c-fdd3-417f-8b26-3670ae1b8f24",
+                    "79ce305a-3596-4d34-8d0d-8cd4a07bdea9",
+                    "589d2bb2-1c99-4b42-bf7f-b6ba4be2e51a",
+                    "ebaf184d-9ed7-4c9b-bf28-bac78ba75988",
+                    "87e0273a-ca9d-4813-9062-e7ddc28efe71",
+                    "1ea1efd8-59d1-409e-9717-30fd0d4619ab",
+                    "77c4adb6-d78d-49fa-b52c-5d9529ecab8f",
+                    "5056bb99-d526-4f39-82b7-59cc9b0e0383",
+                    "b3a61061-b9a3-4b2c-b3bc-98d03d885162",
+                    "5f9ac21b-2a88-4d09-8ec5-401c82c7d033",
+                    "734af15c-91ef-4cb5-8d96-4fd00d22c150",
+                    "e5786ea9-2e50-4634-bdef-bd0fe8fab66c",
+                    "1571c3f9-3ae1-4dd0-957c-ec822038e0a2",
+                    "db4e4d83-87a3-45d8-b1d5-7e4ad7c02029",
+                    "e9bcba43-7fe7-4b57-a87a-04f54df23c23",
+                    "12ff4ce7-686f-45ca-98e3-1a4458994760",
+                    "9ff97bd1-fb5f-4ffa-a537-426fb9157051",
+                    "4dd9933f-8e18-407f-9b11-9f54aa98fa48",
+                    "8d92dc87-b20f-45b5-81bf-d5a1d2b6eda8",
+                    "18f44c10-0101-4d7c-8763-e7eaa1b4b39a"
+                ]
+            }
+        },
+        "modulesBiggestFirst": {
+            "duration": 60047.6324570002,
+            "result": {
+                "isTimedOut": true,
+                "modules": null
+            }
+        },
+        "modulesSmallestFirst": {
+            "duration": 60298.82391500007,
+            "result": {
+                "isTimedOut": true,
+                "modules": null
+            }
+        },
+        "levelsBiggestFirst": {
+            "duration": 0.02647299994714558,
+            "result": {
+                "isTimedOut": true,
+                "levels": null
+            }
+        },
+        "levelsSmallestFirst": {
+            "duration": 0.0013249998446553946,
+            "result": {
+                "isTimedOut": true,
+                "levels": null
+            }
+        },
+        "cycles": {
+            "duration": 29462.906147000147,
+            "result": {
+                "isTimedOut": false,
+                "cycles": 27
+            }
+        },
+        "unstructuredness": {
+            "duration": 0.016581999836489558,
+            "result": {
+                "isTimedOut": true,
+                "unstructuredness": null
+            }
+        }
+    }
+}

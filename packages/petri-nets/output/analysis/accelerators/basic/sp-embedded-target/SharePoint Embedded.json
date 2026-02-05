@@ -1,0 +1,75 @@
+{
+    "petriNet": {
+        "places": 28,
+        "transitions": 34,
+        "arcs": 66
+    },
+    "metrics": {
+        "volume": {
+            "duration": 0.059680999999727646,
+            "result": 128
+        },
+        "averageOutputArcsPerPlace": {
+            "duration": 0.03772100000014689,
+            "result": 1.2142857142857142
+        },
+        "averageOutputArcsPerTransition": {
+            "duration": 0.03871100000014849,
+            "result": 0.9411764705882353
+        },
+        "cyclomaticNumber": {
+            "duration": 0.0387749999999869,
+            "result": 6
+        },
+        "liveness": {
+            "duration": 19.069441000000097,
+            "result": {
+                "isTimedOut": false,
+                "isL1Live": true,
+                "deadTransitions": []
+            }
+        },
+        "modulesBiggestFirst": {
+            "duration": 35.09824499999968,
+            "result": {
+                "isTimedOut": false,
+                "modules": 21
+            }
+        },
+        "modulesSmallestFirst": {
+            "duration": 31.681959000000006,
+            "result": {
+                "isTimedOut": false,
+                "modules": 17
+            }
+        },
+        "levelsBiggestFirst": {
+            "duration": 0.11285599999973783,
+            "result": {
+                "isTimedOut": false,
+                "levels": 5
+            }
+        },
+        "levelsSmallestFirst": {
+            "duration": 0.061392999999952735,
+            "result": {
+                "isTimedOut": false,
+                "levels": 3
+            }
+        },
+        "cycles": {
+            "duration": 1.0322080000000824,
+            "result": {
+                "isTimedOut": false,
+                "cycles": 1
+            }
+        },
+        "unstructuredness": {
+            "duration": 0.30410699999993085,
+            "result": {
+                "isTimedOut": false,
+                "unstructuredness": -13
+            }
+        }
+    }
+}

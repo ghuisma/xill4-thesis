@@ -1,0 +1,96 @@
+{
+    "petriNet": {
+        "places": 102,
+        "transitions": 121,
+        "arcs": 273
+    },
+    "metrics": {
+        "volume": {
+            "duration": 0.2094550000037998,
+            "result": 496
+        },
+        "averageOutputArcsPerPlace": {
+            "duration": 0.06379699998069555,
+            "result": 1.1862745098039216
+        },
+        "averageOutputArcsPerTransition": {
+            "duration": 0.05880500003695488,
+            "result": 1.256198347107438
+        },
+        "cyclomaticNumber": {
+            "duration": 0.07289499999023974,
+            "result": 52
+        },
+        "liveness": {
+            "duration": 60000.94184499991,
+            "result": {
+                "isTimedOut": true,
+                "isL1Live": false,
+                "deadTransitions": [
+                    "f8efa07c-98b4-4490-ba9a-c37a48693a93",
+                    "9c190745-fa1e-4507-ad8f-2cd823525ada",
+                    "c934e04a-89e7-4029-928f-5fcd4852d7d5",
+                    "a427b301-1edf-456c-8a9b-875b152091a1",
+                    "fef8da3b-7564-47eb-9a65-b5d49563dbd3",
+                    "2e8ecfa1-5ab5-498c-b38c-6e58840d582c",
+                    "b862a0d9-e74f-4ad3-b0a6-ab7aa5efaee5",
+                    "4c6bebf6-2712-408d-ba83-a294ef1541ff",
+                    "54be8067-00ca-4733-a41c-c40ec8de27c9",
+                    "ac305321-3f09-40ad-a815-c5f471dd11e2",
+                    "0532cf72-6c1d-4a28-ba12-7cab9dcbdf26",
+                    "1b664bc1-72ba-4551-8230-a0160e968738",
+                    "158906ed-6575-4855-a464-410238824b93",
+                    "211bd0d7-532d-4a76-b313-48c3156dcbac",
+                    "ad257056-b752-4c94-861e-9b0c6641621a",
+                    "95db2997-2e9c-4bb2-9107-3c6c2e91bc7e",
+                    "f7d8996e-95e2-45e0-a7bc-ae54dcb6bdc3",
+                    "61c20859-dfb8-49f1-8134-2a92eecddee8",
+                    "2d0838bb-9b3d-4b7d-acd1-00328dbb3ac9",
+                    "c6f1d645-0ed2-42bf-b901-767855d853cf"
+                ]
+            }
+        },
+        "modulesBiggestFirst": {
+            "duration": 60033.27527099999,
+            "result": {
+                "isTimedOut": true,
+                "modules": null
+            }
+        },
+        "modulesSmallestFirst": {
+            "duration": 62494.296622999944,
+            "result": {
+                "isTimedOut": true,
+                "modules": null
+            }
+        },
+        "levelsBiggestFirst": {
+            "duration": 0.004120999947190285,
+            "result": {
+                "isTimedOut": true,
+                "levels": null
+            }
+        },
+        "levelsSmallestFirst": {
+            "duration": 0.0009650001302361488,
+            "result": {
+                "isTimedOut": true,
+                "levels": null
+            }
+        },
+        "cycles": {
+            "duration": 18973.916292000096,
+            "result": {
+                "isTimedOut": false,
+                "cycles": 1265
+            }
+        },
+        "unstructuredness": {
+            "duration": 0.020314000081270933,
+            "result": {
+                "isTimedOut": true,
+                "unstructuredness": null
+            }
+        }
+    }
+}

@@ -1,0 +1,80 @@
+{
+    "petriNet": {
+        "places": 100,
+        "transitions": 108,
+        "arcs": 229
+    },
+    "metrics": {
+        "volume": {
+            "duration": 0.12504700000863522,
+            "result": 437
+        },
+        "averageOutputArcsPerPlace": {
+            "duration": 0.0715730000520125,
+            "result": 1.08
+        },
+        "averageOutputArcsPerTransition": {
+            "duration": 0.1126369999255985,
+            "result": 1.1203703703703705
+        },
+        "cyclomaticNumber": {
+            "duration": 0.07032099994830787,
+            "result": 23
+        },
+        "liveness": {
+            "duration": 60001.143494000076,
+            "result": {
+                "isTimedOut": true,
+                "isL1Live": false,
+                "deadTransitions": [
+                    "9b7d73cc-a7e4-4a16-8bc1-3ad35bea051d",
+                    "6139d465-dfa7-49ee-9106-a1ab6a65db19",
+                    "aa8303f1-c2e1-4a2d-96ba-5f872da45ec2",
+                    "127d3525-3f9c-43bd-9017-f253bd077ed6"
+                ]
+            }
+        },
+        "modulesBiggestFirst": {
+            "duration": 60012.418488000054,
+            "result": {
+                "isTimedOut": true,
+                "modules": null
+            }
+        },
+        "modulesSmallestFirst": {
+            "duration": 60063.187367999926,
+            "result": {
+                "isTimedOut": true,
+                "modules": null
+            }
+        },
+        "levelsBiggestFirst": {
+            "duration": 0.007575999945402145,
+            "result": {
+                "isTimedOut": true,
+                "levels": null
+            }
+        },
+        "levelsSmallestFirst": {
+            "duration": 0.0012499999720603228,
+            "result": {
+                "isTimedOut": true,
+                "levels": null
+            }
+        },
+        "cycles": {
+            "duration": 4552.410642000032,
+            "result": {
+                "isTimedOut": false,
+                "cycles": 7
+            }
+        },
+        "unstructuredness": {
+            "duration": 0.015272999997250736,
+            "result": {
+                "isTimedOut": true,
+                "unstructuredness": null
+            }
+        }
+    }
+}

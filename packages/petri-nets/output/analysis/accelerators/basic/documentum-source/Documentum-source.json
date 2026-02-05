@@ -1,0 +1,77 @@
+{
+    "petriNet": {
+        "places": 129,
+        "transitions": 127,
+        "arcs": 286
+    },
+    "metrics": {
+        "volume": {
+            "duration": 0.14525900012813509,
+            "result": 542
+        },
+        "averageOutputArcsPerPlace": {
+            "duration": 0.07086299988441169,
+            "result": 0.9844961240310077
+        },
+        "averageOutputArcsPerTransition": {
+            "duration": 0.06271000020205975,
+            "result": 1.2519685039370079
+        },
+        "cyclomaticNumber": {
+            "duration": 0.08439900004304945,
+            "result": 32
+        },
+        "liveness": {
+            "duration": 60001.23105300008,
+            "result": {
+                "isTimedOut": true,
+                "isL1Live": false,
+                "deadTransitions": [
+                    "817fac87-3165-49fe-a269-9b22e74c60c4"
+                ]
+            }
+        },
+        "modulesBiggestFirst": {
+            "duration": 60010.72111799987,
+            "result": {
+                "isTimedOut": true,
+                "modules": null
+            }
+        },
+        "modulesSmallestFirst": {
+            "duration": 60079.17291199998,
+            "result": {
+                "isTimedOut": true,
+                "modules": null
+            }
+        },
+        "levelsBiggestFirst": {
+            "duration": 0.0100359998177737,
+            "result": {
+                "isTimedOut": true,
+                "levels": null
+            }
+        },
+        "levelsSmallestFirst": {
+            "duration": 0.0012119999155402184,
+            "result": {
+                "isTimedOut": true,
+                "levels": null
+            }
+        },
+        "cycles": {
+            "duration": 14993.137763000093,
+            "result": {
+                "isTimedOut": false,
+                "cycles": 33
+            }
+        },
+        "unstructuredness": {
+            "duration": 0.019441000185906887,
+            "result": {
+                "isTimedOut": true,
+                "unstructuredness": null
+            }
+        }
+    }
+}

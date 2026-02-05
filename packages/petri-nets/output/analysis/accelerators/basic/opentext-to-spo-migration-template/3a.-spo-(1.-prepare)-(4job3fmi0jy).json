@@ -1,0 +1,96 @@
+{
+    "petriNet": {
+        "places": 104,
+        "transitions": 122,
+        "arcs": 275
+    },
+    "metrics": {
+        "volume": {
+            "duration": 0.21276300004683435,
+            "result": 501
+        },
+        "averageOutputArcsPerPlace": {
+            "duration": 0.08807800011709332,
+            "result": 1.1730769230769231
+        },
+        "averageOutputArcsPerTransition": {
+            "duration": 0.07432799995876849,
+            "result": 1.2540983606557377
+        },
+        "cyclomaticNumber": {
+            "duration": 0.07785799982957542,
+            "result": 51
+        },
+        "liveness": {
+            "duration": 60000.963528999826,
+            "result": {
+                "isTimedOut": true,
+                "isL1Live": false,
+                "deadTransitions": [
+                    "4d93e884-60fc-4db5-bc70-b4c7c4cc6836",
+                    "e8b274bf-9540-450e-bfc6-ec63872ca476",
+                    "23a03619-0869-4d36-a169-c3c77e651595",
+                    "4318b450-1484-4e04-a67b-4866204921c9",
+                    "265bdce6-1052-4c2b-a328-c77c5174c403",
+                    "fe75f619-3cc3-444a-81e4-0a0303ac9880",
+                    "31ff818a-094d-4f1a-a9c8-52492c669618",
+                    "6fe85f41-85de-455a-b8f1-71025c42519e",
+                    "d604c9b7-b172-4e48-8568-889d53cc6f7f",
+                    "980f1006-0ada-454e-9595-88460c701445",
+                    "441e5bde-52df-461f-8846-fe5bc27de3f1",
+                    "55199d49-ec42-4165-a4fc-3033cf5bb240",
+                    "cc46dbd5-4417-4d15-92db-8c51d809aa88",
+                    "47ca785a-f6b2-4271-9c39-abda60d1d322",
+                    "2f09f2d8-38ad-426f-97eb-f1c29264c49d",
+                    "c61ec4eb-1275-4a9e-a51f-b250d27c0666",
+                    "503375f7-1316-4444-b2ae-a8c4beb9bc76",
+                    "6e1d5ac9-f0bc-486d-9c3e-c3e42d385ab6",
+                    "140ae494-7916-4845-a849-ed5280cee05c",
+                    "f230ac7d-4ef0-406c-847b-997144e4288c"
+                ]
+            }
+        },
+        "modulesBiggestFirst": {
+            "duration": 60093.87574299984,
+            "result": {
+                "isTimedOut": true,
+                "modules": null
+            }
+        },
+        "modulesSmallestFirst": {
+            "duration": 60247.91261900007,
+            "result": {
+                "isTimedOut": true,
+                "modules": null
+            }
+        },
+        "levelsBiggestFirst": {
+            "duration": 0.004604999907314777,
+            "result": {
+                "isTimedOut": true,
+                "levels": null
+            }
+        },
+        "levelsSmallestFirst": {
+            "duration": 0.0009759999811649323,
+            "result": {
+                "isTimedOut": true,
+                "levels": null
+            }
+        },
+        "cycles": {
+            "duration": 19123.67767699994,
+            "result": {
+                "isTimedOut": false,
+                "cycles": 1085
+            }
+        },
+        "unstructuredness": {
+            "duration": 0.017433000029996037,
+            "result": {
+                "isTimedOut": true,
+                "unstructuredness": null
+            }
+        }
+    }
+}

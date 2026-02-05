@@ -1,0 +1,75 @@
+{
+    "petriNet": {
+        "places": 83,
+        "transitions": 83,
+        "arcs": 190
+    },
+    "metrics": {
+        "volume": {
+            "duration": 0.23699000000488013,
+            "result": 356
+        },
+        "averageOutputArcsPerPlace": {
+            "duration": 0.1392009999981383,
+            "result": 1
+        },
+        "averageOutputArcsPerTransition": {
+            "duration": 0.13501800000085495,
+            "result": 1.2891566265060241
+        },
+        "cyclomaticNumber": {
+            "duration": 0.18879099999321625,
+            "result": 26
+        },
+        "liveness": {
+            "duration": 680.5661420000106,
+            "result": {
+                "isTimedOut": false,
+                "isL1Live": true,
+                "deadTransitions": []
+            }
+        },
+        "modulesBiggestFirst": {
+            "duration": 9463.141021000003,
+            "result": {
+                "isTimedOut": false,
+                "modules": 36
+            }
+        },
+        "modulesSmallestFirst": {
+            "duration": 9624.927956,
+            "result": {
+                "isTimedOut": false,
+                "modules": 26
+            }
+        },
+        "levelsBiggestFirst": {
+            "duration": 0.14851800000178628,
+            "result": {
+                "isTimedOut": false,
+                "levels": 3
+            }
+        },
+        "levelsSmallestFirst": {
+            "duration": 0.08451899999636225,
+            "result": {
+                "isTimedOut": false,
+                "levels": 4
+            }
+        },
+        "cycles": {
+            "duration": 68.79025099999853,
+            "result": {
+                "isTimedOut": false,
+                "cycles": 4
+            }
+        },
+        "unstructuredness": {
+            "duration": 0.05548799999814946,
+            "result": {
+                "isTimedOut": false,
+                "unstructuredness": -5
+            }
+        }
+    }
+}
