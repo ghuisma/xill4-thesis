@@ -1,0 +1,23 @@
+{
+    "name": "thesis",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "start": "./jdk8u452-b09-jre/bin/java -jar PIPE-gui-5.0.2.jar",
+        "parse": "ts-node src/scripts/parseAccelerators.ts",
+        "xml": "ts-node src/scripts/buildPipeXML.ts",
+        "analyse": "ts-node src/scripts/analyse.ts",
+        "coverability": "ts-node src/scripts/coverability.ts"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "ts-node": "^10.9.2",
+        "typescript": "^5.8.3",
+        "uuid": "^11.1.0",
+        "xmlbuilder2": "^3.1.1",
+        "zod": "^3.24.2"
+    }
+}

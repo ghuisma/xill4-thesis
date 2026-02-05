@@ -1,0 +1,187 @@
+{
+  "icon": "fa fa-microchip",
+  "reference": "Extract",
+  "name": "Test",
+  "id": "2yan08v9gzj",
+  "design": {
+    "im9myrzep": {
+      "id": "im9myrzep",
+      "x": 1133,
+      "y": 595,
+      "component": "g9hwor",
+      "connections": {
+        "output": []
+      },
+      "config": {
+        "logType": "info",
+        "message": [
+          "Subscribe"
+        ]
+      },
+      "debugMode": false
+    },
+    "im9myry6p": {
+      "id": "im9myry6p",
+      "x": 1149,
+      "y": 320,
+      "component": "g9hwor",
+      "connections": {
+        "output": []
+      },
+      "config": {
+        "logType": "info",
+        "message": [
+          "Input"
+        ]
+      },
+      "debugMode": false
+    },
+    "im9myr19d": {
+      "id": "im9myr19d",
+      "x": 854,
+      "y": 343,
+      "component": "pbrjdp",
+      "connections": {
+        "output": [
+          {
+            "id": "im9myry6p",
+            "index": "input"
+          }
+        ]
+      },
+      "config": {
+        "name": "Input"
+      },
+      "debugMode": false
+    },
+    "im9myr4lh": {
+      "id": "im9myr4lh",
+      "x": 311,
+      "y": 92,
+      "component": "1mqmc8g",
+      "connections": {
+        "output": []
+      },
+      "config": {
+        "id": "uwbipka9aza_im9myvv2r"
+      },
+      "debugMode": false
+    },
+    "im9myr8mg": {
+      "id": "im9myr8mg",
+      "x": 792,
+      "y": 608,
+      "component": "j4r4x9",
+      "connections": {
+        "output": [
+          {
+            "id": "im9myrzep",
+            "index": "input"
+          }
+        ]
+      },
+      "config": {
+        "topic": "Topic"
+      },
+      "debugMode": false
+    },
+    "im9myrcjy": {
+      "id": "im9myrcjy",
+      "x": 311,
+      "y": 301,
+      "component": "1r6lh6i",
+      "connections": {
+        "output": []
+      },
+      "config": {
+        "topic": "Topic"
+      },
+      "debugMode": false
+    },
+    "im9myrp21": {
+      "id": "im9myrp21",
+      "x": 41,
+      "y": 77,
+      "component": "o7msm5",
+      "connections": {
+        "output": [
+          {
+            "id": "im9myr4lh",
+            "index": "input"
+          }
+        ]
+      },
+      "config": {
+        "type": "string",
+        "random": false,
+        "data": "Foo"
+      },
+      "debugMode": false
+    },
+    "im9myrsan": {
+      "id": "im9myrsan",
+      "x": 26,
+      "y": 315,
+      "component": "o7msm5",
+      "connections": {
+        "output": [
+          {
+            "id": "im9myrcjy",
+            "index": "input"
+          }
+        ]
+      },
+      "config": {
+        "type": "string",
+        "random": false,
+        "data": "Bar"
+      },
+      "debugMode": false
+    },
+    "paused": {},
+    "imadxwvm0": {
+      "id": "imadxwvm0",
+      "x": 143,
+      "y": 588,
+      "component": "11k8foe",
+      "connections": {
+        "output": [
+          {
+            "id": "iqa1ofbqa1",
+            "index": "input"
+          }
+        ]
+      },
+      "config": {
+        "code": "// your code goes here\n\ndone();",
+        "enableMapping": false,
+        "connection": "%mongoConnection%",
+        "mongoTls": false,
+        "mongoTlsAllowInvalidCertificates": false,
+        "mongoTlsCA": ""
+      },
+      "debugMode": false
+    },
+    "iqa1ofbqa1": {
+      "id": "iqa1ofbqa1",
+      "x": 442,
+      "y": 648,
+      "component": "g9hwor",
+      "connections": {
+        "output": []
+      },
+      "config": {
+        "logType": "info",
+        "message": [
+          "Input"
+        ]
+      },
+      "debugMode": false
+    }
+  },
+  "projectId": "33fj2pccxsj",
+  "variables": {
+    "mongoConnection": "%XILL4_MONGO_CONNECTION%"
+  },
+  "xill4_version": "4.55.2"
+}
