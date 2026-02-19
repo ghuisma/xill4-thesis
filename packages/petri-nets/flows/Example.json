@@ -1,0 +1,263 @@
+{
+    "icon": "fa fa-microchip",
+    "name": "Example",
+    "design": {
+        "imltjfoqc": {
+            "id": "imltjfoqc",
+            "x": 656,
+            "y": 368,
+            "component": "1j96s4i",
+            "connections": {
+                "output": [],
+                "e139a585510a502bbf1841cf589f5086": [
+                    {
+                        "id": "imltjfuy6",
+                        "index": "input"
+                    },
+                    {
+                        "id": "i150v150v1",
+                        "index": "input"
+                    }
+                ],
+                "505a83f220c02df2f85c3810cd9ceb38": [
+                    {
+                        "id": "imltjg4kc",
+                        "index": "input"
+                    }
+                ]
+            },
+            "config": {
+                "expressions": {
+                    "Failure": "true"
+                },
+                "default": "Success"
+            },
+            "debugMode": false,
+            "outputs": [
+                {
+                    "id": "e139a585510a502bbf1841cf589f5086",
+                    "name": "Failure"
+                },
+                {
+                    "id": "505a83f220c02df2f85c3810cd9ceb38",
+                    "name": "Success"
+                }
+            ]
+        },
+        "imltjf129": {
+            "id": "imltjf129",
+            "x": 176,
+            "y": 288,
+            "component": "o7msm5",
+            "connections": {
+                "output": [
+                    {
+                        "id": "imltjfht5",
+                        "index": "input"
+                    }
+                ]
+            },
+            "config": {
+                "type": "object",
+                "random": true,
+                "data": "{}"
+            },
+            "debugMode": false
+        },
+        "imltjfb5f": {
+            "id": "imltjfb5f",
+            "x": 176,
+            "y": 496,
+            "component": "pbrjdp",
+            "connections": {
+                "output": [
+                    {
+                        "id": "imltjfht5",
+                        "index": "input"
+                    }
+                ]
+            },
+            "config": {
+                "name": "Input"
+            },
+            "debugMode": false
+        },
+        "imltjfht5": {
+            "id": "imltjfht5",
+            "x": 416,
+            "y": 368,
+            "component": "qhbz6k",
+            "connections": {
+                "output": [
+                    {
+                        "id": "imltjfoqc",
+                        "index": "input"
+                    },
+                    {
+                        "id": "imltjfmb0",
+                        "index": "input"
+                    }
+                ],
+                "error": [
+                    {
+                        "id": "imltjfsse",
+                        "index": "input"
+                    }
+                ]
+            },
+            "config": {
+                "method": "get",
+                "url": "",
+                "headersEnabled": false,
+                "headers": "{}",
+                "bodyEnabled": false,
+                "bodyAs": "text",
+                "body": "",
+                "responseType": "json",
+                "outputPath": ".\\.downloads\\",
+                "filename": "",
+                "resolveBodyOnly": true,
+                "ignoreAttributes": true,
+                "allowBooleanAttributes": false,
+                "parseAttributeValue": false,
+                "alwaysCreateTextNode": false,
+                "parseComments": false,
+                "parseTagValue": false,
+                "preserveOrder": false,
+                "removeNSPrefix": false,
+                "trimValues": true,
+                "unpairedTags": "",
+                "attributesGroupName": "@_attributes",
+                "beforeHookEnabled": false,
+                "beforeHook": "",
+                "afterHookEnabled": false,
+                "afterHook": "",
+                "authType": "none",
+                "username": "",
+                "password": "",
+                "token": "",
+                "domain": "",
+                "workstation": "",
+                "ntlmTokenType": "type3",
+                "tokenUrl": "",
+                "clientId": "",
+                "clientSecret": "",
+                "ignoreTokenCache": false,
+                "tlsAllowInvalidCertificates": false,
+                "tlsCA": "",
+                "mutualTls": false,
+                "tlsCert": "",
+                "tlsKey": "",
+                "requestLimit": 1000,
+                "interval": 60000,
+                "concurrent": 10,
+                "requestTimeout": 10000,
+                "responseTimeout": 10000,
+                "followRedirects": true,
+                "maxRedirects": 10,
+                "useMongo": false,
+                "disableCaching": false,
+                "connection": "%mongoConnection%",
+                "mongoTls": false,
+                "mongoTlsAllowInvalidCertificates": false,
+                "mongoTlsCA": ""
+            },
+            "debugMode": false
+        },
+        "imltjfmb0": {
+            "id": "imltjfmb0",
+            "x": 656,
+            "y": 192,
+            "component": "rk2xt9",
+            "connections": {
+                "output": []
+            },
+            "config": {
+                "updateInterval": 1
+            },
+            "debugMode": false
+        },
+        "imltjfsse": {
+            "id": "imltjfsse",
+            "x": 656,
+            "y": 608,
+            "component": "g9hwor",
+            "connections": {
+                "output": []
+            },
+            "config": {
+                "logType": "info",
+                "message": "No message specified, you can customize this message in the configuration"
+            },
+            "debugMode": false
+        },
+        "imltjfuy6": {
+            "id": "imltjfuy6",
+            "x": 896,
+            "y": 400,
+            "component": "g9hwor",
+            "connections": {
+                "output": []
+            },
+            "config": {
+                "logType": "info",
+                "message": "No message specified, you can customize this message in the configuration"
+            },
+            "debugMode": false
+        },
+        "i150v150v1": {
+            "id": "i150v150v1",
+            "x": 896,
+            "y": 192,
+            "component": "rk2xt9",
+            "connections": {
+                "output": []
+            },
+            "config": {
+                "updateInterval": 1
+            },
+            "debugMode": false
+        },
+        "imltjg4kc": {
+            "id": "imltjg4kc",
+            "x": 896,
+            "y": 576,
+            "component": "btgod4",
+            "connections": {
+                "output": [
+                    {
+                        "id": "imltjg7k9",
+                        "index": "input"
+                    }
+                ]
+            },
+            "config": {
+                "outputResultOnly": false,
+                "parseJSON": false,
+                "autoParseIsoDate": true,
+                "template": "{\n    \"_id\": \"{{_id}}\",\n    \"kind\": \"RECORD\",\n    \"source\": {\n        \"id\": \"{{source.id}}\",\n        \"parentIds\": [\"{{source.parentIds}}\"],\n        \"hierarchies\": [\"{{source.hierarchies}}\"],\n        \"ancestors\": [\"{{source.ancestors}}\"],\n        \"name\": {\n            \"systemName\": \"{{source.name.systemName}}\",\n            \"displayName\": \"{{source.name.displayName}}\"\n        },\n        \"description\": \"{{source.description}}\",\n        \"contentType\": {\n            \"systemName\": \"{{source.contentType.systemName}}\",\n            \"displayName\": \"{{source.contentType.displayName}}\"\n        },\n        \"versionInfo\": {\n            \"label\": \"{{source.versionInfo.label}}\",\n            \"minor\": 1,\n            \"major\": 1,\n            \"seriesId\": \"{{source.id}}\",\n            \"isCurrent\": true\n        },\n        \"states\": [\"{{source.states}}\"],\n        \"created\": {\n            \"date\": \"{{source.created.date}}\",\n            \"principal\": {\n                \"systemName\": \"{{source.created.principal.systemName}}\",\n                \"displayName\": \"{{source.created.principal.displayName}}\"\n            }\n        },\n        \"lastModified\": {\n            \"date\": \"{{source.lastModified.date}}\",\n            \"principal\": {\n                \"systemName\": \"{{source.lastModified.principal.systemName}}\",\n                \"displayName\": \"{{source.lastModified.principal.displayName}}\"\n            }\n        },\n        \"lastAccessed\": {\n            \"date\": \"{{source.lastAccessed.date}}\",\n            \"principal\": {\n                \"systemName\": \"{{source.lastAccessed.principal.systemName}}\",\n                \"displayName\": \"{{source.lastAccessed.principal.displayName}}\"\n            }\n        },\n        \"author\": {\n            \"principal\": {\n                \"systemName\": \"{{source.author.principal.systemName}}\",\n                \"displayName\": \"{{source.author.principal.displayName}}\"\n            }\n        },\n        \"owner\": {\n            \"principal\": {\n                \"systemName\": \"{{source.owner.principal.systemName}}\",\n                \"displayName\": \"{{source.owner.principal.displayName}}\"\n            }\n        },\n        \"language\": {\n            \"systemName\": \"{{source.language.systemName}}\",\n            \"displayName\": \"{{source.language.displayName}}\",\n            \"masterReference\": \"{{_id}}\"\n        },\n        \"web\": {\n            \"publishedTo\": [\"{{source.web.publishedTo}}\"],\n            \"url\": \"{{source.web.url}}\"\n        },\n        \"link\": {\n            \"destination\": \"{{source.link.destination}}\",\n            \"internal\": {{source.link.internal}}\n        },\n        \"properties\": {},\n        \"binaries\": [],\n        \"acls\": [],\n        \"auditLogs\": []\n    },\n    \"migration\": {\n        \"id\": \"{{migration.id}}\",\n        \"migrate\": true,\n        \"failed\": false,\n        \"flags\": {},\n        \"workerId\": \"{{migration.workerId}}\",\n        \"workerStatus\": \"{{migration.workerStatus}}\",\n        \"retryMessage\": {},\n        \"retryTarget\": \"\",\n        \"origin\": \"{{migration.origin}}\"\n    }\n}",
+                "validation": false,
+                "xsd": ""
+            },
+            "debugMode": false
+        },
+        "imltjg7k9": {
+            "id": "imltjg7k9",
+            "x": 1136,
+            "y": 608,
+            "component": "1mqmc8g",
+            "connections": {
+                "output": []
+            },
+            "config": {
+                "id": ""
+            },
+            "debugMode": false
+        },
+        "paused": {}
+    },
+    "variables": {
+        "mongoConnection": "%mongo_connection%"
+    },
+    "xill4_version": "4.59.2"
+}

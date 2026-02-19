@@ -1,81 +1,81 @@
 {
-  "variables": {},
-  "author": "",
-  "color": "",
-  "design": {
-    "ile8qe9dt": {
-      "component": "o7msm5",
-      "config": {
-        "data": "{}",
-        "random": true,
-        "type": "object"
-      },
-      "connections": {
-        "output": [
-          {
-            "id": "ilrq9w0vt",
-            "index": "input"
-          }
-        ]
-      },
-      "id": "ile8qe9dt",
-      "x": 140,
-      "y": 178
-    },
-    "ilrq9vz9m": {
-      "component": "lw48l8",
-      "config": {
-        "delay": 1000
-      },
-      "connections": {
-        "output": [
-          {
-            "id": "ilrq9w0vt",
-            "index": "input"
-          }
-        ]
-      },
-      "id": "ilrq9vz9m",
-      "outputs": [
-        {
-          "id": "output",
-          "name": "Output"
-        }
-      ],
-      "x": 588,
-      "y": 453
-    },
-    "ilrq9w0vt": {
-      "component": "lw48l8",
-      "config": {
-        "delay": 1000
-      },
-      "connections": {
-        "output": [
-          {
+    "variables": {},
+    "author": "",
+    "color": "",
+    "design": {
+        "ile8qe9dt": {
+            "component": "o7msm5",
+            "config": {
+                "data": "{}",
+                "random": true,
+                "type": "object"
+            },
+            "connections": {
+                "output": [
+                    {
+                        "id": "ilrq9w0vt",
+                        "index": "input"
+                    }
+                ]
+            },
+            "id": "ile8qe9dt",
+            "x": 140,
+            "y": 178
+        },
+        "ilrq9vz9m": {
+            "component": "lw48l8",
+            "config": {
+                "delay": 1000
+            },
+            "connections": {
+                "output": [
+                    {
+                        "id": "ilrq9w0vt",
+                        "index": "input"
+                    }
+                ]
+            },
             "id": "ilrq9vz9m",
-            "index": "input"
-          }
-        ]
-      },
-      "id": "ilrq9w0vt",
-      "outputs": [
-        {
-          "id": "output",
-          "name": "Output"
-        }
-      ],
-      "x": 567,
-      "y": 187
+            "outputs": [
+                {
+                    "id": "output",
+                    "name": "Output"
+                }
+            ],
+            "x": 588,
+            "y": 453
+        },
+        "ilrq9w0vt": {
+            "component": "lw48l8",
+            "config": {
+                "delay": 1000
+            },
+            "connections": {
+                "output": [
+                    {
+                        "id": "ilrq9vz9m",
+                        "index": "input"
+                    }
+                ]
+            },
+            "id": "ilrq9w0vt",
+            "outputs": [
+                {
+                    "id": "output",
+                    "name": "Output"
+                }
+            ],
+            "x": 567,
+            "y": 187
+        },
+        "paused": {}
     },
-    "paused": {}
-  },
-  "group": "",
-  "icon": "fas fa-microchip",
-  "name": "Ping-Pong",
-  "reference": "",
-  "version": "",
-  "xill4_version": "4.55.2",
-  "id": "lycxj0wiadr",
-  "projectId": "33fj2pccxsj"
+    "group": "",
+    "icon": "fas fa-microchip",
+    "name": "Ping-Pong",
+    "reference": "",
+    "version": "",
+    "xill4_version": "4.55.2",
+    "id": "lycxj0wiadr",
+    "projectId": "33fj2pccxsj"
 }
